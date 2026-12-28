@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
+import { getHolidayNotice } from '@/lib/holidayNotice';
 import { escapeHtml, isValidEmail } from '@/lib/sanitize';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
@@ -59,6 +60,7 @@ export async function POST(request: Request) {
 </style>
 </head>
 <body>
+  ${getHolidayNotice()}
   <div class="header">
     <h1>🙋‍♀️ Nouvelle candidature bénévole/FA</h1>
     <div class="type">${escapeHtml(data.volunteerType)}</div>
