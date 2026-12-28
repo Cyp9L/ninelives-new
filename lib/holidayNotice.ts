@@ -12,5 +12,5 @@ export function getHolidayNotice(now: Date = new Date()): string {
 
   if (!isHolidayPeriod) return '';
 
-  return `<p style="text-align:center;font-weight:bold;margin:0 0 20px;">${HOLIDAY_NOTICE_TEXT}</p>`;
+  return `<p style="text-align:center;font-weight: 900;margin:0 0 20px;border-style: solid;border-color: crimson;">${HOLIDAY_NOTICE_TEXT}</p>`;
 }
